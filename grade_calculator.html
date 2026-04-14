@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Student Grade Calculator</h1>
+        <p class="intro">Add each subject and its marks, then calculate your grade instantly.</p>
+        
+        <form id="gradeForm">
+            <div id="subjectsContainer">
+                <div class="subject-item">
+                    <input type="text" class="subject-name" placeholder="Subject Name" required>
+                    <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks (0-100)" required>
+                    <button type="button" class="remove-subject">❌</button>
+                </div>
+            </div>
+            
+            <div class="button-group">
+                <button type="button" id="addSubjectBtn" class="secondary">➕ Add Subject</button>
+                <button type="button" id="calculateBtn">Calculate Grades 🎯</button>
+            </div>
+        </form>
+        
+        <div id="results" class="results">
+            <div class="result-item">
+                <span class="result-label">Total Marks:</span>
+                <span class="result-value" id="totalMarks"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Average Marks:</span>
+                <span class="result-value" id="averageMarks"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Grade:</span>
+                <span class="result-value" id="grade"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Status:</span>
+                <span class="result-value" id="status"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Highest Scoring Subject:</span>
+                <span class="result-value" id="highestMark"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Lowest Scoring Subject:</span>
+                <span class="result-value" id="lowestMark"></span>
+            </div>
+            <div class="subjects-list">
+                <h3>📋 Subjects and Marks:</h3>
+                <div id="subjectsDisplay"></div>
+            </div>
+        </div>
+        
+        <div id="error" class="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
